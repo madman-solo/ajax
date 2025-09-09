@@ -118,3 +118,4 @@ common.js部分：
 ![alt text](image-134.png)
 ![alt text](image-135.png)
 练习series和color:
+![alt text](image-136.png)
