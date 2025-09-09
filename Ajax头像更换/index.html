@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!-- 初始化样式 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reset.css@2.0.0/reset.min.css">
+  <!-- 核心样式 -->
+  <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+  <div class="container">
+    <h6>设置头像</h6>
+    <div class="avatar-container">
+      <img src="./头像/A人体3.png" alt="avatar">
+      <label for="upload">选择图片</label>
+      <input type="file" id="upload" class="img-upload" style="display: none;">
+      <div class="check">确定</div>
+    </div>
+  </div>
+  <!-- 导入axios -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <!-- 导入核心代码 -->
+  <script src="./index.js"></script>
+
+
+</body>
+
+</html>

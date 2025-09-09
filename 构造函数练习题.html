@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    function Person(name) {
+      this.name = name
+    }
+    // Person.prototype.sayHi = function () {//这种相当于给Person的原型添加了一个方法，并没有重新赋值Person.prototype
+    //   console.log('his name is' + this.name);
+    // }
+    Person.prototype = {
+      // constructor: Person,//这种情况下constructor指向不明确，因为是相当于重新给portotype赋值了,然后没给constructor属性,所以不能指向Person
+      sayHi: function () {
+        console.log('his name is ' + this.name);
+      }
+    }
+    var zhangsan = new Person('张三')
+    console.log(zhangsan.name);
+    console.log(Person.prototype);
+    console.log(Person.prototype.constructor);
+
+
+  </script>
+</body>
+
+</html>

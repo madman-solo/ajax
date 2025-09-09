@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    // function sort(array, callback) {
+    //   for (const i in array) {
+    //     for (const j in array) {
+    //       if (callback(array[i], array[j]) < 0) {
+    //         let temp = array[i]
+    //         array[i] = array[j]
+    //         array[j] = temp
+    //       }
+    //     }
+    //   }
+    //   return array
+    // }
+    // let arr = [1, 3, 2]
+    // console.log(sort(arr, (a, b) => a - b));//[1,2,3]
+    // const hd = [1, 2, 3, 4]
+    // console.table(hd)//以表格形式打印出数组元素
+
+    // let arr = [{ name: 'jack' }, { name: 'pink' }]
+    // for (let value of arr) {
+    //   value.name += '后盾人'
+    //   // value.name = `${value.name}后盾人`
+    // }
+    // console.table(arr);//原数组变化
+
+    // let arr = ['hou', 'dun']
+    // let hd = arr.map(function (value, index, arr) {//(value, index, arr) ：（值，索引，原数组）
+    //   return `${value}+'后盾人`
+    // })
+    // console.table(hd);
+    // console.table(arr);//原数组不变
+
+    // let str = [{ name: 'css', teacher: 'pink' },
+    // { name: 'js', teacher: 'pink' },
+    // { name: 'js进阶', teacher: '后盾人' }]
+    // let houdun = str.map(value => {
+    //   return {
+    //     name: `${value.name}`,
+    //     teacher: `${value.teacher}`,
+    //     click: 100
+    //   }
+    // })
+    // console.table(houdun);
+    // console.table(str);//原数组不变
+
+    // let arr = [1, 2, 3, 4, 5]
+
+    // //返回a-b.  a-b<0,就是升序
+    // let res = arr.sort((a, b) => a - b)
+    // console.table(res);//[1,2,3,4,5]
+
+    // // 返回b-a.  a-b>0,就是降序
+    // let res1 = arr.sort((a, b) => b - a)
+    // console.table(res1);//[5,4,3,2,1]
+
+
+    //   let hd = { name: 'jack', age: 19 }
+    //   let bd = { name: 'jack', age: 19 }
+    //   let set = new WeakSet()
+    //   set.add(hd)
+
+    //   //1.
+    //   hd = null
+    //   console.log(hd)//null，引用数据类型传址。
+    //   console.log(bd)//{name:'jack',age:19}，引用数据类型传址。
+
+
+    // let set = new Set(['hdcms', 'houdunren'])
+
+    // // 1.for-each:
+    // set.forEach(function (value, key, set) {
+    //   console.log(value, key)//hdcms hdcms
+    //   //houdunren houdunren,即对于Set类型，value和key一样
+    // })
+
+    // //2. for-of
+    // for (const item of set) {
+    //   console.log(item);//hdcms  //houdunren
+    // }
+
+    // hd();
+    // function hd() {
+    //   console.log('houdunren')
+    // }
+    // var hd = function () {
+    //   console.log('html')
+    // }
+
+    // function hd() {
+    //   let n = 1
+    //   return function () {
+    //     console.log(++n)
+    //   }
+
+    // }
+    // let a = hd()
+    // a()//2
+    // a()//3
+
+    // for (let i = 1; i <= 3; i++) {
+    //   setTimeout(function () {
+    //     console.log(i)//1 2 3
+    //   }, 1000)
+    // }
+
+    // for (var i = 1; i <= 3; i++) {
+    //   setTimeout(function () {
+    //     console.log(i)//最后只会输出4。重点：定时器是异步编程，等最后执行。
+    //   }, 1000)
+    // }
+
+    // let arr = [];
+    // for (var i = 1; i <= 3; i++) {
+    //   (function (i) {
+    //     arr.push(function () {
+    //       return i;
+    //     });
+    //   })(i);
+    // }
+    // console.log(arr); // [ƒ, ƒ, ƒ]
+    // console.log(arr[1]); // function () { return i; }
+    // console.log(arr[1]()); // 2
+    // class User {
+    //   constructor(name, age) {
+    //     this.name = name
+    //     this.age = age
+    //   }
+    //   static creat(...args) {
+    //     // class 里的 this 指向的是类本身（User），类不能像函数那样直接调用
+    //     return new this(...args)
+    //   }//静态方法直接加到函数上，User调用
+    //   show() {
+    //     console.log('houdunrne.com');
+    //   }//show是直接加到原型上(方法直接加到原型上)
+    // }
+    // let h = new User('向军', 18)
+    // console.log(h);
+    // console.dir(User);
+    // h.show()
+    // console.log(User.creat('jack', 20));//User {name: 'jack', age: 20}
+
+    // let num = '(010)199827622 (102)172529303'
+    // console.log(num.match(/\((\d+)\)(\d+)/g));//['(010)199827622', '(102)172529303']
+    // console.log(num.replace(/\((\d+)\)(\d+)/g, '$1-$2'));//010-199827622 102-172529303
+    // console.log(num.replace(/\((\d+)\)(\d+)/g, (p0, p1, p2) => p1 + '-' + p2));//010-199827622 102-172529303
+
+    // let hr = "%后海大鲨鱼&"
+    // //$' 表示匹配结果后面的文本:
+    // console.log(hr.replace(/后海大鲨鱼/, "$'"));//%&&,这里是将该字符替换成后面的部分
+    // //$` 表示匹配结果前面的文本:
+    // console.log(hr.replace(/后海大鲨鱼/, "$`") === '%%&');//true
+    // //$& 表示匹配到的内容:
+    // console.log(hr.replace(/后海大鲨鱼/, '$&'));//%后海大鲨鱼&
+    // //$n 表示第n个捕获组的内容:
+    // console.log(hr.replace(/(后海)大鲨鱼/, '$1'));//%后海&
+
+    // let phone = '2002/02/12,2002-02-12,2002/02-12,2002-02/12'
+    // let reg = /\d{4}([-\/])\d{2}\1\d{2}/g  //满足前面的和后面的字符一致
+    // console.log(phone.match(reg));//['2002/02/12', '2002-02-12']
+
+
+    // let hd = 'laolundesi&&fuermosi-address:香榭路504号'
+    // const reg = /(?<chinese>\p{sc=Han})/gu
+    // //写法1：
+    // document.body.innerHTML = hd.replace(reg, (match, p1, offset, string, groups) => {
+    //   console.log(match);
+    //   console.log(p1);
+    //   console.log(offset);
+    //   console.log(string);
+    //   console.log(groups);//{chinese: '香'} {chinese: '榭'} {chinese: '路'} {chinese: '号'}
+
+    //   //在 JS 中，要使用捕获组对象来访问命名捕获组的值。
+    //   //注意：只有有别名时，才会有groups对象
+    //   //groups属性是一个对象，包含了所有命名捕获组的键值对。如果没有命名捕获组，groups属性的值为undefined。 
+    //   return `<span style="color: brown;">${groups.chinese}</span>`
+    // });
+
+    // const promises = [
+    //   Promise.resolve('成功'),
+    //   Promise.reject('失败'),
+    //   Promise.resolve('完成')
+    // ];
+
+    // Promise.allSettled(promises)
+    //   .then(values => {
+    //     let res = values.filter(item => {
+    //       return item.status === 'fulfilled';
+    //     });
+    //     console.log(res);
+    //   });
+
+    // const promiseA = new Promise((resolve) => setTimeout(() => resolve('A'), 1000));
+    // const promiseB = new Promise((resolve) => setTimeout(() => resolve('B'), 500));
+    // const promiseC = new Promise((resolve, reject) => setTimeout(() => reject('C failed'), 1500));
+
+    // Promise.race([promiseA, promiseB, promiseC])
+    //   .then(result => {
+    //     console.log('First resolved:', result); // Outputs: 'First resolved: B'
+    //   })
+    //   .catch(error => {
+    //     console.error('First rejected:', error);
+    //   });
+
+    // function queue(num) {
+    //   let promise = Promise.resolve();
+    //   for (let i = 0; i < num; i++) {
+    //     promise = promise.then(() => {
+    //       return new Promise(resolve => {
+    //         setTimeout(() => {
+    //           console.log(`Task ${i + 1} completed`);
+    //           resolve();
+    //           //当 resolve() 被调用时，当前 Promise 的状态会从 pending 变为 resolved。
+    //           // 才会触发下一个 then 回调的执行
+    //           //简而言之：没改变状态，就不会执行then
+    //         }, 1000);
+    //       });
+    //     });
+    //   }
+    //   return promise;
+    // }
+    // queue(10)
+
+
+    // async function hd5() {
+    //   try {
+    //     let result = await new Promise((resolve, reject) => {
+    //       setTimeout(() => {
+    //         reject('Promise rejected!');
+    //       }, 2000);
+    //     });
+    //     console.log(result); // 不会执行
+    //   } catch (error) {
+    //     console.error(error); // 输出: Promise rejected! 
+    //   } finally {
+    //     console.log('Finally block executed!'); // 输出: Finally block executed!
+    //   }
+    // }
+    // hd5()
+
+    // async function hd6() {
+    //   let result = await new Promise((resolve, reject) => {
+    //     setTimeout(() => {
+    //       reject('Promise rejected!');
+    //     }, 2000);
+    //   }).catch((error) => {
+    //     console.error(error); // 输出: Promise rejected!
+    //     // 没有返回值 → 默认返回 undefined
+    //   });
+    //   console.log(result); //// result 是 .catch() 返回的 Promise 的 resolved 值（undefined）
+    // }
+    // hd6()
+
+    function delay(ms) {
+      return new Promise(resolve => setTimeout(resolve, ms));
+    }
+
+    async function run() {
+      console.log('Start');
+      await delay(2000); // 等待 2 秒
+      console.log('End');
+    }
+
+    run();
+
+
+  </script>
+</body>
+
+</html>

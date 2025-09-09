@@ -1,0 +1,120 @@
+## 黑马就业数据平台-项目：
+![alt text](image-78.png)
+![alt text](image-79.png)
+1.git文件夹
+2.文件夹里面打开git-bash
+3.初始化仓库：输入：git init
+4.文件夹里面导入模板素材
+5.输入：git add.
+6.输入：git commit -m"初始化"
+7.git log --oneline
+8.创建并转到新的分支dev,输入：git checkout -b dev
+9.项目目录:
+![alt text](image-80.png)
+10.axios基地址：
+![alt text](image-81.png)
+![alt text](image-82.png)
+11.抽取轻提示函数：
+![alt text](image-83.png)
+![alt text](image-84.png)
+![alt text](image-85.png)
+12.用户注册及校验：
+![alt text](image-86.png)
+![alt text](image-87.png)
+![alt text](image-88.png)
+13.用户登录：
+![alt text](image-89.png)
+![alt text](image-90.png)
+![alt text](image-91.png)
+14.JWT介绍：
+![alt text](image-92.png)
+![alt text](image-93.png)
+作用：使用令牌（token）访问页面，调用接口。
+15.
+![alt text](image-94.png)
+token在‘应用’里面看。
+![alt text](image-95.png)
+16.
+![alt text](image-96.png)
+![alt text](image-97.png)
+17.退出登录：
+![alt text](image-98.png)
+![alt text](image-99.png)
+查看需要删除的键：
+![alt text](image-100.png)
+![alt text](image-102.png)
+git：
+![alt text](image-101.png)
+18.首页——统计数据：
+![alt text](image-103.png)
+![alt text](image-104.png)
+![alt text](image-105.png)
+19.首页——登陆状态失效：
+![alt text](image-106.png)
+![alt text](image-107.png)
+### axios拦截器：
+![alt text](image-119.png)
+#### axios拦截器-请求拦截器统一设置-设置token：
+![alt text](image-108.png)
+![alt text](image-77.png)
+![alt text](image-110.png)
+##### `axios.interceptors.request.use()` ：
+该方法需要传入两个函数参数：一个用于处理成功的请求，一个用于处理请求错误。
+
+使用方式如下：
+
+```js
+axios.interceptors.request.use(
+  // 请求成功时的处理函数
+  (config) => {
+    // 可以在这里修改请求配置，如添加token、设置请求头等
+    // 例如：config.headers.Authorization = 'Bearer ' + token;
+    return config; // 必须返回配置对象
+  },
+  // 请求错误时的处理函数
+  (error) => {
+    // 处理请求错误，如网络错误等
+    return Promise.reject(error); // 返回错误供后续处理
+  }
+);
+```
+
+这个拦截器会在每个请求发送前执行，你可以利用它统一处理请求配置，比如添加认证信息、设置默认参数等，从而避免在每个请求中重复编写相同的代码。
+#### axios-拦截器（响应部分）-统一处理token失效：
+![alt text](image-111.png)
+![alt text](image-112.png)
+>响应拦截器可以先一步拿到报错结果（相较于登陆页面的报错信息）
+
+省去登陆页面失效的处理内容：
+![alt text](image-113.png)
+统一处理首页-统计数据内容：
+![alt text](image-114.png)
+common.js部分：
+![alt text](image-115.png)
+![alt text](image-116.png)
+#### aixos响应拦截器——数据剥离：
+![alt text](image-117.png)
+![alt text](image-118.png)
+## git仓库配置：
+![alt text](image-120.png)
+![alt text](image-121.png)
+![alt text](image-122.png)
+![alt text](image-123.png)
+![alt text](image-124.png)
+![alt text](image-125.png)
+![alt text](image-126.png)
+## 数据可视化：
+![alt text](image-127.png)
+![alt text](image-128.png)
+![alt text](image-129.png)
+### echarts基础配置：
+![alt text](image-130.png)
+![alt text](image-131.png)
+练习配置tittle和legend：
+![alt text](image-132.png)
+练习配置grid和xAxis:
+![alt text](image-133.png)
+练习yAxis和tooltip:
+![alt text](image-134.png)
+![alt text](image-135.png)
+练习series和color:
