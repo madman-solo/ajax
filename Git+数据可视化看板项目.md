@@ -1,6 +1,7 @@
 ## 黑马就业数据平台-项目：
 ![alt text](image-78.png)
 ![alt text](image-79.png)
+![alt text](image-140.png)
 1.git文件夹
 2.文件夹里面打开git-bash
 3.初始化仓库：输入：git init
@@ -95,6 +96,11 @@ common.js部分：
 #### aixos响应拦截器——数据剥离：
 ![alt text](image-117.png)
 ![alt text](image-118.png)
+### 图表显示模块：
+![alt text](image-138.png)
+![alt text](image-137.png)
+![alt text](image-139.png)
+![alt text](image-141.png)
 ## git仓库配置：
 ![alt text](image-120.png)
 ![alt text](image-121.png)
