@@ -133,6 +133,27 @@ common.js部分：
 ![alt text](image-158.png)
 #### 数据看板-薪资籍贯分布：
 ![alt text](image-159.png)
+#### 数据看板-代码上传:
+![alt text](image-160.png)
+在已经确定好分支的情况下，可以直接：
+- 拉：`git pull`
+- 推送：`git push`
+### 学生信息管理-公共逻辑整合：
+![alt text](image-161.png)
+>用户名标签还有退出登录的标签Id名都一样，所以和首页的部分相同：
+![alt text](image-162.png)
+![alt text](image-163.png)
+#### 信息管理-新增学员：
+![alt text](image-165.png)
+##### 显示弹框：
+![alt text](image-164.png) 
+##### 省市区联动：
+![alt text](image-166.png)
+![alt text](image-167.png)
+##### 数据新增：
+![alt text](image-168.png) 
+![alt text](image-169.png)
+![alt text](image-170.png)
 ## git仓库配置：
 ![alt text](image-120.png)
 ![alt text](image-121.png)
