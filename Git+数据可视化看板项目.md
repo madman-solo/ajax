@@ -131,6 +131,8 @@ common.js部分：
 ###### 切换效果：
 ![alt text](image-157.png)
 ![alt text](image-158.png)
+#### 数据看板-薪资籍贯分布：
+![alt text](image-159.png)
 ## git仓库配置：
 ![alt text](image-120.png)
 ![alt text](image-121.png)
