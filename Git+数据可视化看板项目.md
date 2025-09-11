@@ -184,6 +184,7 @@ common.js部分：
 ##### 信息管理-调整弹框逻辑：
 ![alt text](image-184.png)
 ![alt text](image-185.png)
+>`form.reset()`表单的清空并不会清空选项框。
 ## git仓库配置：
 ![alt text](image-120.png)
 ![alt text](image-121.png)
@@ -208,3 +209,9 @@ common.js部分：
 ![alt text](image-135.png)
 练习series和color:
 ![alt text](image-136.png)
+## Node.js:
+![alt text](image-186.png)
+安装：
+![alt text](image-187.png)
+使用：
+![alt text](image-188.png)
