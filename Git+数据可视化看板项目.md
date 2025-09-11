@@ -215,3 +215,16 @@ common.js部分：
 ![alt text](image-187.png)
 使用：
 ![alt text](image-188.png)
+fs模块：
+![alt text](image-189.png)
+集成终端中：cls代表清空当前终端屏幕上的内容。
+示例：
+![alt text](image-190.png)
+path模块：
+![alt text](image-191.png)
+示例：
+![alt text](image-194.png)
+![alt text](image-192.png)
+>cd 03：即进入当前文件的子目录中的03文件中。
+简化版：
+![alt text](image-193.png)
