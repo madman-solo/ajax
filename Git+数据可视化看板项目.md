@@ -228,3 +228,15 @@ path模块：
 >cd 03：即进入当前文件的子目录中的03文件中。
 简化版：
 ![alt text](image-193.png)
+###### 注意：
+- 当第一次输入有错误时，终端会报错，即使第二遍改对了，也不会再执行了
+- 需要把上面的代码注释掉，再执行第二遍
+### 案例——压缩前端HTML代码：
+![alt text](image-195.png)
+### 案例——压缩前端Js代码并整合进html中：
+![alt text](image-196.png)
+![alt text](image-197.png)
+### URL：
+![alt text](image-200.png)
+![alt text](image-199.png)
+![alt text](image-198.png)
