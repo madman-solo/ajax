@@ -154,6 +154,36 @@ common.js部分：
 ![alt text](image-168.png) 
 ![alt text](image-169.png)
 ![alt text](image-170.png)
+#### 信息管理-删除数据：
+![alt text](image-171.png)
+##### 抽取函数-删除数据：
+![alt text](image-172.png)
+#### 信息管理-编辑学生信息：
+![alt text](image-174.png)
+###### 信息管理-抽取编辑函数：
+![alt text](image-173.png)
+###### 信息管理-根据id获取数据：
+![alt text](image-176.png)
+###### 信息管理-弹框+设置部分数据：
+![alt text](image-175.png)
+###### 信息管理-设置籍贯：
+![alt text](image-177.png)
+###### 小技巧：
+![alt text](image-178.png)
+>在控制台可以直接打印出$0，显示的是相应的元素数据。
+##### 信息管理-保存修改：
+![alt text](image-179.png) 
+###### 给弹框dom元素设置自定义Id属性：
+![alt text](image-180.png)
+>有id值的是编辑框，没有的是新增框。
+###### 函数抽取+调用：
+![alt text](image-181.png)
+![alt text](image-182.png)
+###### 数据收集+转换+提交（和数据新增的函数相似）：
+![alt text](image-183.png)
+##### 信息管理-调整弹框逻辑：
+![alt text](image-184.png)
+![alt text](image-185.png)
 ## git仓库配置：
 ![alt text](image-120.png)
 ![alt text](image-121.png)
