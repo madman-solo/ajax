@@ -240,3 +240,11 @@ path模块：
 ![alt text](image-200.png)
 ![alt text](image-199.png)
 ![alt text](image-198.png)
+### Web服务：
+##### 创建Web服务：
+![alt text](image-201.png)
+![alt text](image-202.png)
+Ctrl+C：终止程序
+cls：清空屏幕
+##### 支持中文字符：
+![alt text](image-203.png)
