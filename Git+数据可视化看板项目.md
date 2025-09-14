@@ -248,3 +248,35 @@ Ctrl+C：终止程序
 cls：清空屏幕
 ##### 支持中文字符：
 ![alt text](image-203.png)
+### 省份列表案例：
+![alt text](image-204.png)
+![alt text](image-206.png)
+![alt text](image-205.png)
+>`res.end()`即结束响应。注意：该方法返回的字符串只能是JSON格式。
+### 城市列表案例：
+![alt text](image-207.png)
+![alt text](image-209.png)
+![alt text](image-210.png)
+### 案例-浏览时钟：
+![alt text](image-211.png)
+### 模块化：
+![alt text](image-212.png)
+##### CommonJs标准语法:
+![alt text](image-213.png)
+##### ECMAScript标准语法：
+![alt text](image-214.png)
+![alt text](image-215.png)
+### 包:
+![alt text](image-216.png)
+###### 示例：
+![alt text](image-217.png)
+![alt text](image-218.png)
+###### 重点：
+![alt text](image-219.png)
+#### npm-软件包管理器：
+![alt text](image-220.png)
+###### 使用步骤：
+![alt text](image-221.png)
+###### 示例：
+![alt text](image-222.png)
+###### 总结：
