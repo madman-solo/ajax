@@ -280,3 +280,8 @@ cls：清空屏幕
 ###### 示例：
 ![alt text](image-222.png)
 ###### 总结：
+![alt text](image-223.png)
+![alt text](image-224.png)
+### nodemon:
+![alt text](image-225.png)
+![alt text](image-226.png)
