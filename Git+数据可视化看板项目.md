@@ -323,8 +323,9 @@ cls：清空屏幕
 ##### 下包：
 ![alt text](image-247.png)
 - webpack:核心包
-- webpack-cli:
-- --save-dev:
+- webpack-cli:此工具用于在命令行中运行 webpack。
+>注意：
+安装一个将被打包到生产环境 bundle 的包时，应该使用 npm install --save；而安装一个用于开发环境的包时（例如代码检查工具、测试库等），应该使用 npm install --save-dev。请查看 npm 文档 以了解更多相关信息。
 ##### 自定义配置：
 ![alt text](image-248.png)
 ##### 运行自定义命令：
@@ -343,7 +344,71 @@ cls：清空屏幕
 ![alt text](image-257.png)
 ![alt text](image-258.png)
 ### 自动生成html文件：
+#### 插件
+>插件用于扩展Webpack的功能，如优化打包、生成 HTML、压缩代码等。
+
 ![alt text](image-259.png)
 ![alt text](image-260.png)
 ![alt text](image-261.png)
 ![alt text](image-262.png)
+### Webpack加载器（loader）：
+>Webpack 本身只能处理 JS 和 JSON 文件，Loader 用于转换非 JS 资源（如 CSS、图片、TypeScript 等）为模块。
+#### 打包css模块：
+![alt text](image-263.png)
+##### 处理 CSS 文件
+>需要 `css-loader`（解析 CSS 中的 @import 和 url()）和 `style-loader`（将 CSS 注入到 HTML的`<style>` 标签中）。
+###### 安装依赖：
+`npm install css-loader style-loader --save-dev`
+###### 配置：
+```js
+// webpack.config.js
+module.exports = {
+  module: {
+    rules: [
+      {
+        test: /\.css$/, // 匹配所有 .css 文件
+        exclude: /node_modules/, // 排除 node_modules 目录
+        use: ['style-loader', 'css-loader'] // 执行顺序：css-loader -> style-loader
+      }
+    ]
+  }
+};
+```
+![alt text](image-264.png)
+![alt text](image-265.png)
+#### 打包less模块：
+![alt text](image-266.png)
+#### 资源模块：
+![alt text](image-267.png)
+###### `type:'asset'`根据文件的大小：
+- 大于8Kb，文件复制到输出的目录下
+- 小于8kb,把文件转成base64打包进js文件中（减少网路请求次数）
+![alt text](image-268.png)
+![alt text](image-269.png)
+![alt text](image-270.png)
+#### babel-loader:
+![alt text](image-271.png)
+`-D`就相当于：`--save-dev`
+##### babel编译器：
+![alt text](image-272.png)
+![alt text](image-273.png)
+### 注册用户：
+![alt text](image-274.png)
+###### 引入axios包：
+![alt text](image-283.png)
+### Webpack开发服务器：
+![alt text](image-275.png)
+##### 步骤一：
+![alt text](image-276.png)
+##### 步骤二：
+![alt text](image-277.png)
+##### 步骤三：
+![alt text](image-278.png)
+>取消进程:`ctrl+C`
+### 打包模式：
+![alt text](image-279.png)
+### 开发环境调错-source map：
+![alt text](image-280.png)
+![alt text](image-281.png)
+### 解析别名alias:
+![alt text](image-282.png)
