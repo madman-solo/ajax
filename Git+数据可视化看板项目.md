@@ -285,6 +285,15 @@ cls：清空屏幕
 ### nodemon:
 ![alt text](image-225.png)
 ![alt text](image-226.png)
+###### 使用 nodemon 等自动重启工具
+性别归类案例中：
+如果你用 nodemon your-script.js 执行脚本，nodemon 会监控文件变化并自动重启脚本。如果你的脚本运行过程中会修改自身或监控目录下的文件（比如你代码中会生成 “男.json”“女.json” 并保存在监控目录下），就会触发 nodemon 再次重启脚本，形成循环调用。
+例如：
+脚本运行 → 生成 “男.json” → nodemon 检测到文件变化 → 重启脚本 → 再次生成文件 → 再次重启……
+###### nodemon核心功能：
+nodemon 的核心功能是监控指定目录下的文件变化（默认是执行脚本所在的目录），当检测到文件被修改（新增、编辑、删除）时，会自动重启脚本。
+>注意：
+dist 目录通常是打包输出目录，不会包含在 nodemon 默认的核心监控范围内（nodemon 更关注源代码文件）。
 ### node.js总结：
 ![alt text](image-227.png)
 ![alt text](image-228.png)
