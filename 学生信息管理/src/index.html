@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!-- 1. 引入 Bootstrap 核心 CSS（必须） -->
+  <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous"> -->
+  <link href="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+  <!-- 1.引入axios包，引入bootstrap -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script> -->
+
+  <!-- 替换 Axios -->
+  <script src="https://cdn.bootcdn.net/ajax/libs/axios/1.4.0/axios.min.js"></script>
+  <!-- 替换 Bootstrap JS -->
+  <script src="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/5.3.0/js/bootstrap.min.js"></script>
+  <!-- 2.弹框设置 -->
+  <!-- 表单Modal容器 -->
+  <div class="container mt-5">
+    <!-- <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#infoFormModal"
+      style="display: none;">打开个人信息表单</button> -->
+
+    <!-- 个人信息表单模态框 -->
+    <div class="modal fade modal-form" id="infoFormModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">个人信息采集</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="关闭"></button>
+          </div>
+
+          <div class="modal-body">
+            <form id="personalInfoForm" class="needs-validation" novalidate="">
+              <!-- 姓名字段 -->
+              <div class="form-group">
+                <label for="fullname" class="form-label">姓名 <span class="text-danger">*</span></label>
+                <input type="text" class="form-control" id="fullname" required="">
+                <div class="invalid-feedback">请输入您的姓名</div>
+              </div>
+
+              <!-- 年龄字段 -->
+              <div class="form-group">
+                <label for="age" class="form-label">年龄 <span class="text-danger">*</span></label>
+                <input type="number" class="form-control" id="age" min="0" max="150" required="">
+                <div class="invalid-feedback">请输入有效的年龄（0-150之间）</div>
+              </div>
+
+              <!-- 学历字段 -->
+              <div class="form-group">
+                <label for="education" class="form-label">学历 <span class="text-danger">*</span></label>
+                <select class="form-select" id="education" required="">
+                  <option value="">请选择学历</option>
+                  <option value="primary">小学</option>
+                  <option value="middle">初中</option>
+                  <option value="high">高中</option>
+                  <option value="college">专科</option>
+                  <option value="bachelor">本科</option>
+                  <option value="master">硕士</option>
+                  <option value="doctor">博士</option>
+                </select>
+                <div class="invalid-feedback">请选择您的学历</div>
+              </div>
+
+              <!-- 学科字段 -->
+              <div class="form-group">
+                <label for="subject" class="form-label">学科 <span class="text-danger">*</span></label>
+                <select class="form-select" id="subject" required="">
+                  <option value="">请选择学科</option>
+                  <option value="math">数学</option>
+                  <option value="chinese">语文</option>
+                  <option value="english">英语</option>
+                  <option value="physics">物理</option>
+                  <option value="chemistry">化学</option>
+                  <option value="biology">生物</option>
+                  <option value="history">历史</option>
+                  <option value="geography">地理</option>
+                  <option value="politics">政治</option>
+                </select>
+                <div class="invalid-feedback">请选择学科</div>
+              </div>
+
+              <!-- 性别字段 -->
+              <div class="form-group">
+                <label class="form-label">性别 <span class="text-danger">*</span></label>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="gender" id="male" value="male" required="">
+                  <label class="form-check-label" for="male">男</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="gender" id="female" value="female" required="">
+                  <label class="form-check-label" for="female">女</label>
+                </div>
+                <div class="invalid-feedback">请选择性别</div>
+              </div>
+            </form>
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">取消</button>
+            <button type="button" class="btn btn-primary" id="submitInfo">提交</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- 3.写出隐藏表头 -->
+  <input type="text" id="stuName" placeholder="姓名">
+  <input type="text" id="stuSub" placeholder="学科">
+  <input type="text" id="stuAge" placeholder="年龄">
+  <input type="text" id="stuGender" placeholder="性别">
+  <input type="text" id="stuAcademic" placeholder="学历">
+  <button id="addStu">添加</button>
+  <table border="1" id="stuTable">
+    <thead>
+      <tr>
+        <th>序号</th>
+        <th>姓名</th>
+        <th>年龄</th>
+        <th>学科</th>
+        <th>学历</th>
+        <th>操作</th>
+      </tr>
+    </thead>
+    <tbody id="stuTbody">
+    </tbody>
+  </table>
+
+  <script src="./show.js" type="module"></script>
+</body>
+
+</html>
