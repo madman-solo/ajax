@@ -111,26 +111,32 @@
     </div>
   </div>
   <!-- 3.写出隐藏表头 -->
-  <input type="text" id="stuName" placeholder="姓名">
-  <input type="text" id="stuSub" placeholder="学科">
-  <input type="text" id="stuAge" placeholder="年龄">
-  <input type="text" id="stuGender" placeholder="性别">
-  <input type="text" id="stuAcademic" placeholder="学历">
-  <button id="addStu">添加</button>
-  <table border="1" id="stuTable">
-    <thead>
-      <tr>
-        <th>序号</th>
-        <th>姓名</th>
-        <th>年龄</th>
-        <th>学科</th>
-        <th>学历</th>
-        <th>操作</th>
-      </tr>
-    </thead>
-    <tbody id="stuTbody">
-    </tbody>
-  </table>
+  <div id="formhead">
+    <input type="text" id="stuName" placeholder="姓名">
+    <input type="text" id="stuSub" placeholder="学科">
+    <input type="text" id="stuAge" placeholder="年龄">
+    <input type="text" id="stuGender" placeholder="性别">
+    <input type="text" id="stuAcademic" placeholder="学历">
+    <button id="addStu">添加</button>
+  </div>
+
+  <!-- 3. 学生信息表格 -->
+  <div class="table-container">
+    <table id="stuTable">
+      <thead>
+        <tr>
+          <th>序号</th>
+          <th>姓名</th>
+          <th>年龄</th>
+          <th>学科</th>
+          <th>学历</th>
+          <th>操作</th>
+        </tr>
+      </thead>
+      <tbody id="stuTbody">
+      </tbody>
+    </table>
+  </div>
 
   <script src="./show.js" type="module"></script>
 </body>

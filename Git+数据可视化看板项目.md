@@ -275,6 +275,8 @@ cls：清空屏幕
 ![alt text](image-219.png)
 #### npm-软件包管理器：
 ![alt text](image-220.png)
+##### 重点：
+npm要求
 ###### 使用步骤：
 ![alt text](image-221.png)
 ###### 示例：
@@ -421,3 +423,48 @@ module.exports = {
 ![alt text](image-281.png)
 ### 解析别名alias:
 ![alt text](image-282.png)
+## 使用lodash包里面的随机数函数：
+```js
+// 导入lodash
+const _ = require('lodash');
+
+// 使用lodash的random函数生成0-10之间的随机整数
+// 当第三个参数为true时，生成整数
+const randomInt = _.random(0, 10, true);
+
+// 输出结果
+console.log('生成的0-10之间的随机整数是：', randomInt);
+```
+>_.random(min, max, isInteger)是 lodash 提供的随机数生成函数
+第一个参数0是最小值
+第二个参数10是最大值
+第三个参数true指定生成整数（如果不传递此参数，默认生成浮点数）
+## res.end()&&res.send():
+#### res.end()
+>是 Node.js 原生 HTTP 模块提供的基础方法，仅用于结束响应流程。
+它的主要作用是告知客户端 "响应已完成"，可以不带参数（仅结束响应），也可以传递简单的字符串或 Buffer 作为响应体，但不会自动处理数据格式或设置响应头。
+
+示例：
+```js
+// 原生 HTTP 模块中使用
+const http = require('http');
+http.createServer((req, res) => {
+  res.writeHead(200, {'Content-Type': 'text/plain'}); // 需要手动设置响应头
+  res.end('Hello World'); // 结束响应并发送内容
+}).listen(3000);
+```
+
+#### res.send()
+>是 Express 框架提供的便捷方法（原生 HTTP 模块没有），不仅能结束响应，还会自动处理数据格式和响应头。
+它支持多种数据类型（字符串、对象、数组、Buffer 等），并会根据数据类型自动设置 Content-Type（如 JSON 数据会自动设置为 application/json）。
+
+示例：
+```js
+// Express 框架中使用
+const express = require('express');
+const app = express();
+app.get('/', (req, res) => {
+  res.send({ message: 'Hello World' }); // 自动设置 Content-Type: application/json
+});
+app.listen(3000);
+```

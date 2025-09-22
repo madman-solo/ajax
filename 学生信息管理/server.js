@@ -76,6 +76,8 @@ server.delete('/result/:id', (req, res) => {
   const id = Number(req.params.id) //获取请求参数中的id
   if (id) {
     students.splice(id - 1, 1)
+    console.log(students);
+
     res.send(students)
   }
 })

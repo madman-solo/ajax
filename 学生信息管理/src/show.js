@@ -231,15 +231,10 @@ tbody.addEventListener('click', function (e) {
   if (e.target.classList.contains('delete')) {
     // 5.1.0当用户点击删除按钮时给用户提示：您确定删除该学生信息么
     alert("您确定要删除该学生内容吗？")
-    // 5.2当用户点击取消时，不做删除
-    document.querySelector('.btn-secondary').addEventListener('click', function () {
-      modal.hide()
-    })
-    // 5.3服务器删除该学生信息
-    // 5.3.1当用户点击确定时，删除并重新渲染页面
     const id = e.target.getAttribute('data-id');
-    submitBtn.addEventListener('click', function () {
+    setTimeout(function () {
       deleteStu(id)
-    })
+    }, 1000)
+
   }
 });

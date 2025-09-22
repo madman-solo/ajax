@@ -1,3 +1,115 @@
+  /* --- 表格优化样式 --- */
+
+  /* 容器样式：使表格居中 */
+  .table-container {
+    display: flex;
+    justify-content: center;
+    /* 水平居中 */
+    align-items: center;
+    /* 垂直居中 (如需) */
+    margin-top: 20px;
+    /* 与上方元素的间距 */
+    padding: 0 15px;
+    /* 在小屏幕上留出左右边距 */
+  }
+
+  /* 表格整体样式 */
+  #stuTable {
+    width: 100%;
+    max-width: 900px;
+    /* 限制表格最大宽度，在大屏幕上更美观 */
+    border-collapse: separate;
+    /* 关键：允许边框和圆角生效 */
+    border-spacing: 0;
+    background-color: #ffffff;
+    /* 白色背景，干净清爽 */
+    border-radius: 8px;
+    /* 圆角边框 */
+    overflow: hidden;
+    /* 确保内部元素也遵循圆角 */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    /* 轻微阴影，增加层次感 */
+  }
+
+  /* 表头样式 */
+  #stuTable thead {
+    background: linear-gradient(180deg, #000000, #020100);
+    /* 优雅的蓝紫色渐变 */
+    color: #ffffff;
+    /* 白色文字 */
+  }
+
+  #stuTable th {
+    padding: 14px 12px;
+    text-align: center;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+
+  /* 表格主体样式 */
+  #stuTable tbody tr {
+    transition: background-color 0.2s ease;
+    /* 平滑过渡效果 */
+  }
+
+  /* 行与行之间用细线隔开 */
+  #stuTable tbody tr:not(:last-child) {
+    border-bottom: 1px solid #e5e7eb;
+    /* 淡灰色分隔线 */
+  }
+
+  /* 单元格样式 */
+  #stuTable td {
+    padding: 14px 12px;
+    text-align: center;
+    color: #374151;
+    /* 深灰色文字，比纯黑更柔和 */
+    border-right: 1px solid #f3f4f6;
+    /* 细边框分隔列 */
+  }
+
+  /* 去掉最后一列的右边框 */
+  #stuTable td:last-child {
+    border-right: none;
+  }
+
+
+  /* 鼠标悬停高亮效果 */
+  #stuTable tbody tr:hover {
+    background-color: #fafafa;
+    /* 悬停时背景变浅 */
+    cursor: default;
+    /* 保持鼠标默认样式 */
+  }
+
+  /* 操作按钮样式优化 */
+  #stuTable .delete,
+  #stuTable .edit {
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+  }
+
+  #stuTable .delete {
+    background-color: #90080d;
+    /* 危险红色 */
+    color: white;
+    margin-right: 8px;
+  }
+
+  #stuTable .edit {
+    background-color: #075298;
+    /* 主色调蓝色 */
+    color: white;
+  }
+
+  #stuTable .delete:hover,
+  #stuTable .edit:hover {
+    opacity: 0.9;
+  }
+
   .modal-form .modal-content {
     border-radius: 6px;
     max-width: 550px;
@@ -89,4 +201,24 @@
 
   .text-danger {
     color: #dc3545;
+  }
+
+  /* --- 让添加学生的表单行居中 --- */
+
+  #formhead {
+    display: flex;
+
+    /* 2. 主轴（水平）居中 */
+    justify-content: center;
+
+    /* 3. 交叉轴（垂直）居中 */
+    align-items: center;
+
+    /* 4. 添加一些外边距，让它和其他元素有间距 */
+    margin-top: 5px;
+    margin-bottom: 20px;
+
+    /* 5. 为子元素（输入框和按钮）之间添加间距 */
+    gap: 10px;
+    /* 你可以根据需要调整这个间距大小 */
   }
